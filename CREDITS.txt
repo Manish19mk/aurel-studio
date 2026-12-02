@@ -1,0 +1,125 @@
+# AUREL STUDIO — PORTFOLIO PROJECT
+## CREDITS AND THIRD-PARTY NOTICES
+
+This file identifies the third-party libraries, typefaces, AI-assisted imagery and development tools used in the AUREL Studio portfolio project.
+
+Third-party components and services remain subject to their respective licences and terms. This file does not grant additional rights to use them.
+
+---
+
+## 1. JAVASCRIPT LIBRARIES
+
+**Three.js 0.161.0**
+
+- Purpose: WebGL renderer used for the interactive form study in the philosophy section.
+- Licence: MIT
+- Source: https://github.com/mrdoob/three.js
+- CDN: https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js
+- Addons: https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/
+
+**GSAP 3.12.5**
+
+- Purpose: Animation engine for reveals, parallax and counter animations.
+- Licence: GreenSock licensing terms.
+- Source: https://github.com/greensock/GSAP
+- Licence: https://gsap.com/licensing/
+- CDN: https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js
+
+**GSAP ScrollTrigger 3.12.5**
+
+- Purpose: Scroll-linked animations.
+- Licence: Same applicable GreenSock licensing terms as GSAP.
+- CDN: https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js
+
+These libraries are loaded from jsDelivr at runtime and are not bundled in this project.
+
+---
+
+## 2. TYPEFACES
+
+The following typefaces are served through Google Fonts. They are distributed under the SIL Open Font License 1.1 (OFL), subject to the terms of that licence.
+
+**Instrument Serif**
+- Designer: Rodrigo Fuenzalida
+- Licence: SIL Open Font License 1.1
+- Source: https://fonts.google.com/specimen/Instrument+Serif
+
+**Inter Tight**
+- Designer: Rasmus Andersson
+- Licence: SIL Open Font License 1.1
+- Source: https://fonts.google.com/specimen/Inter+Tight
+
+**IBM Plex Mono**
+- Designer: IBM / Bold Monday
+- Licence: SIL Open Font License 1.1
+- Source: https://fonts.google.com/specimen/IBM+Plex+Mono
+
+OFL information: https://openfontlicense.org/
+
+---
+
+## 3. AI-GENERATED DEMONSTRATION IMAGERY
+
+The images in `assets/images/` are AI-generated visual assets used as demonstration imagery for this fictional architecture and interior design studio concept.
+
+**Image generation attribution**
+- Service: Pollinations.ai
+- Website: https://pollinations.ai/
+- Image endpoint: https://image.pollinations.ai/
+
+The images represent conceptual architectural scenes, interiors, courtyards and material studies. They are not presented as photographs of completed AUREL Studio projects or real client work.
+
+**Important notice**
+
+AI-generated outputs may not be unique. Rights, permitted uses and restrictions may depend on the model, provider and applicable terms. No claim of exclusive ownership or unrestricted commercial-use rights is made for these generated images.
+
+**Image preparation**
+
+The generated images were cropped, colour-adjusted, resized and exported as WebP assets for use in this project.
+
+---
+
+## 4. DEVELOPMENT AND TESTING TOOLS
+
+The following tools were used during project preparation and testing. They are not required to run the website.
+
+- **OpenCode** — AI-assisted development environment.
+- **DeepSeek** — AI model used during development.
+- **Google Gemini** — AI model used during development.
+- **Anthropic Claude** — AI model used during development.
+- **sharp** — Image processing; Apache License 2.0.
+  https://sharp.pixelplumbing.com/
+- **Puppeteer** — Browser automation and testing; Apache License 2.0.
+  https://pptr.dev/
+
+AI tools and model providers are subject to their own terms and policies.
+
+---
+
+## 5. ICONS AND GRAPHICS
+
+The favicon (`assets/favicon.svg`), interface details, decorative elements and procedural geometry are included as part of the project.
+
+Any third-party materials, if present, remain subject to their respective licences and terms.
+
+---
+
+## 6. FICTIONAL PROJECT AND NO AFFILIATION
+
+AUREL Studio is a fictional architecture and interior design studio concept created for portfolio demonstration purposes.
+
+It is not affiliated with any real architecture or interior design practice. Studio details, project descriptions, locations and other business information are illustrative and should not be interpreted as real client engagements or completed projects.
+
+Any resemblance to existing studios, projects, buildings or places is unintended.
+
+---
+
+## 7. PROJECT RIGHTS AND THIRD-PARTY LICENCES
+
+The overall AUREL Studio project is presented as a proprietary portfolio project.
+
+The project’s proprietary notice does not override the licences or terms applicable to third-party software, fonts, services or other materials.
+
+Nothing in this file grants permission to reproduce, redistribute, modify or commercially reuse project materials beyond the permissions provided by their respective rights holders.
+
+For project-level usage restrictions, refer to `LICENSE.txt`.

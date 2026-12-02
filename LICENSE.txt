@@ -1,0 +1,15 @@
+# AUREL STUDIO — PROPRIETARY PORTFOLIO PROJECT
+
+Copyright Notice © 2026 [Manish Kumar V]
+
+AUREL Studio is an independent portfolio demonstration project created with AI-assisted development tools, including OpenCode and third-party AI models.
+
+The project contains AI-generated code, design elements, text, imagery, and other materials.
+
+No permission is granted by this repository to reproduce, redistribute, modify, repackage, or commercially reuse its contents.
+
+Any rights in materials that are owned or controlled by the project creator are reserved to the extent permitted by applicable law.
+
+Third-party software, libraries, fonts, and other components remain subject to their respective licences and terms. AI-generated materials may not be unique, and their ownership and protection are subject to applicable law and provider terms.
+
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
