@@ -1,6 +1,8 @@
 # AUREL Studio
 ### Spaces Shaped with Intent.
 
+**Live Website:** https://manish19mk.github.io/aurel-studio/
+
 An AI-assisted portfolio project showcasing a refined digital experience for a fictional architecture and interior design studio.
 
 AUREL Studio explores an editorial visual direction through a warm ivory and charcoal palette, expressive typography, immersive architectural imagery, interactive project presentations, subtle motion, and a Three.js-powered visual study.
